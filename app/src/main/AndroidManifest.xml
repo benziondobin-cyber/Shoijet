@@ -1,23 +1,16 @@
 <?xml version="1.0" encoding="utf-8"?>
 <manifest
-    
-    xmlns:android="http://schemas.android.com/apk/res/android"
-    package="com.shoijet"
-    android:versionCode="1"
-    android:versionName="1.0">
-    
-    <uses-sdk android:minSdkVersion="21" android:targetSdkVersion="29"/>
+    xmlns:android="http://schemas.android.com/apk/res/android">
+
     <uses-permission android:name="android.permission.INTERNET"/>
     <application
         android:icon="@drawable/ic_launcher"
         android:label="@string/app_name"
         android:theme="@style/AppTheme"
-        
         android:supportsRtl="true"
-        		android:usesCleartextTraffic="true"
-		>
+        android:usesCleartextTraffic="true">
         <activity
-            android:name="com.shoijet.MainActivity"
+            android:name=".MainActivity"
             android:label="@string/app_name"
             android:exported="true">
             <intent-filter>
